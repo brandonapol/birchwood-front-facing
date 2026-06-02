@@ -722,6 +722,45 @@ const recipes: Blog[] = [
 		],
 		"nutrition": [
 		]
+	},
+	{
+		id: gen_id(),
+		title: "Smashed Chicken with Chimichurri, Crispy Smashed Potatoes & Arugula Salad",
+		ingredients: [
+			"4 chicken breasts",
+			"2 tsp kosher salt",
+			"1 tsp black pepper",
+			"1 tsp garlic powder",
+			"0.5 tsp smoked paprika",
+			"2 tbsp olive oil (for chicken)",
+			"1.5 lbs baby potatoes",
+			"3 tbsp olive oil (for potatoes)",
+			"1 cup flat-leaf parsley, packed",
+			"2 tbsp fresh oregano leaves",
+			"4 garlic cloves",
+			"3 tbsp red wine vinegar",
+			"0.5 cup olive oil (for chimichurri)",
+			"0.5 tsp red pepper flakes",
+			"4 oz arugula",
+			"2 oz parmesan wedge",
+			"1 lemon",
+			"2 tbsp olive oil (for dressing)",
+		],
+		instructions: [
+			"1. Boil potatoes: Place 1.5 lbs baby potatoes in a pot, cover with cold salted water. Bring to a boil and cook until fork-tender, about 18 minutes. Drain and let steam dry for a few minutes.",
+			"2. Make chimichurri: Finely chop parsley, oregano, and garlic cloves. Combine in a bowl with red wine vinegar, 0.5 cup olive oil, red pepper flakes, and a pinch of salt. Stir well. Taste and adjust. Set aside — it gets better as it sits.",
+			"3. Smash and roast potatoes: Preheat oven to 425°F. Spread drained potatoes on a baking sheet. Use the bottom of a glass to smash each one to about half an inch. Drizzle with olive oil, season with salt and pepper. Roast until edges are deeply golden and crispy, about 25 minutes, flipping once halfway.",
+			"4. Pound and season chicken: Place chicken breasts between two sheets of plastic wrap and pound to an even half-inch thickness. Season both sides with salt, pepper, garlic powder, and smoked paprika.",
+			"5. Sear the chicken: Heat a cast iron or heavy skillet over high heat. Add olive oil. When shimmering, add chicken. Cook without moving for 3–4 minutes until deeply golden. Flip and cook another 3 minutes. Rest 5 minutes before serving.",
+			"6. Toss the salad: In a large bowl combine arugula with olive oil and the juice of 1 lemon. Season with salt and toss. Shave parmesan over the top.",
+			"7. Plate it: Lay chicken on the plate and spoon chimichurri generously over the top. Add crispy potatoes on the side. Finish with the arugula salad.",
+		],
+		notes: [
+			"Dried oregano works fine if you can't find fresh — use 1 tsp instead of 2 tbsp.",
+			"The chimichurri is also great made the night before.",
+			"Don't skip the rest on the chicken.",
+		],
+		nutrition: [],
 	}
 ];
 
