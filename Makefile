@@ -1,16 +1,18 @@
-.PHONY: lint test build dev help
+.PHONY: build dev clean help
+
+SSG ?= .rattle-ssg/bin/rattle_ssg
 
 help: ## Show this help
 	@grep -E '^[a-zA-Z_-]+:.*?## .*$$' $(MAKEFILE_LIST) | awk 'BEGIN {FS = ":.*?## "}; {printf "  %-10s %s\n", $$1, $$2}'
 
-lint: ## Run type-checking via vue-tsc
-	npx vue-tsc --build --force
+$(SSG): fetch-ssg.sh
+	./fetch-ssg.sh
 
-test: ## Run tests via vitest
-	npx vitest run
+build: clean $(SSG) ## Generate the site into dist
+	$(SSG) site dist
 
-build: ## Production build (type-check + vite build)
-	npm run build
+dev: build ## Build and serve on http://localhost:8000
+	python3 -m http.server 8000 --directory dist
 
-dev: ## Start the dev server
-	npm run dev
+clean: ## Remove the generated site
+	rm -rf dist

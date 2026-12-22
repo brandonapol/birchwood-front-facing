@@ -31,3 +31,5 @@ output.css
 *.sw?
 
 *.tsbuildinfo
+
+.rattle-ssg
