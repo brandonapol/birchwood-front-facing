@@ -1,0 +1,19 @@
+title: Birchwood: Brandon's Recipes
+brand: What's Brandon Eating
+icon: /chef.png
+stylesheet: https://fonts.googleapis.com/css2?family=Kanit:wght@500;700&display=swap
+stylesheet: /site.css
+script: /site.js
+
+collection: recipes
+heading: All Recipes
+back: Back to all recipes
+
+nav: Home | /
+nav: Recipes | /recipes/
+
+footer: GitHub | https://github.com/brandonapol
+footer: LinkedIn | https://www.linkedin.com/in/brandonapol/
+footer: Email | mailto:brandonapol@cedarville.edu?subject=Hello%20there&body=Just%20wanted%20to%20say%20hello.
+footer: Birchwood | https://github.com/brandonapol/Birchwood
+copyright: Brandon Apol
