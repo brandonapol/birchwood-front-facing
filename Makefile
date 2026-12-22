@@ -5,7 +5,7 @@ SSG ?= .rattle-ssg/bin/rattle_ssg
 help: ## Show this help
 	@grep -E '^[a-zA-Z_-]+:.*?## .*$$' $(MAKEFILE_LIST) | awk 'BEGIN {FS = ":.*?## "}; {printf "  %-10s %s\n", $$1, $$2}'
 
-$(SSG):
+$(SSG): fetch-ssg.sh
 	./fetch-ssg.sh
 
 build: clean $(SSG) ## Generate the site into dist
